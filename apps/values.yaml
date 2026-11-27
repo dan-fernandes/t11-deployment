@@ -125,6 +125,7 @@ services:
   t11-coder:
     description: "Coder"
     group: daq  
+    targetRevision: "coder"
 
 
   bl11t-synoptic:
