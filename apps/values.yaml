@@ -122,6 +122,11 @@ services:
     description: Data server that stores and serves scan data
 
     group: daq
+  t11-coder:
+    description: "Coder"
+    group: daq  
+
+
   bl11t-synoptic:
     description: Generated synoptic and component screens
     group: techui
