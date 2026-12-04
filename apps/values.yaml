@@ -122,10 +122,6 @@ services:
     description: Data server that stores and serves scan data
 
     group: daq
-  t11-coder:
-    description: "Coder"
-    group: daq  
-    targetRevision: "coder"
 
 
   bl11t-synoptic:
